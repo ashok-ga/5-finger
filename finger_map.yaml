@@ -1,0 +1,24 @@
+thumb:
+  proximal:  '38'   # ADC pin for thumb proximal joint
+  middle:    '39'   # ADC pin for thumb middle joint
+  distal:    '40'   # ADC pin for thumb distal joint
+
+index:
+  proximal:  '15'   # ADC pin for index proximal joint
+  middle:    '14'   # ADC pin for index middle joint
+  distal:    '41'   # ADC pin for index distal joint
+
+middle:
+  proximal:  '18'   # ADC pin for middle proximal joint
+  middle:    '17'   # ADC pin for middle middle joint
+  distal:    '16'   # ADC pin for middle distal joint
+
+ring:
+  proximal:  '21'   # ADC pin for ring proximal joint
+  middle:    '20'   # ADC pin for ring middle joint
+  distal:    '19'  # ADC pin for ring distal joint
+
+pinky:
+  proximal:  '24'  # ADC pin for pinky proximal joint
+  middle:    '23'  # ADC pin for pinky middle joint
+  distal:    '22'  # ADC pin for pinky distal joint

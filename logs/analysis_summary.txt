@@ -1,0 +1,12 @@
+Analyzed: logs/data.csv at 2025-08-22 17:19:17
+Total samples: 7176
+Rejected out-of-range: 100
+Kept: 7076
+RAW kept min/max: 2255 / 3583
+Degrees min/max: 0.00 / 180.00
+Degrees mean: 104.90, stdev: 62.88
+Degrees P5/P95: 8.90 / 172.96
+
+Calibration used:
+  const int CAL_MIN_ADC = 2255;
+  const int CAL_MAX_ADC = 3583;
